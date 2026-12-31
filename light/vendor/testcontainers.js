@@ -1,4 +1,4 @@
-// import {StartedTestContainer, GenericContainer} from "testcontainers"
+import {StartedTestContainer, GenericContainer} from "testcontainers"
 
 export class Controller {
     /**
